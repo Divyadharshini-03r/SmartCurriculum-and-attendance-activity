@@ -7,11 +7,11 @@ An AI-Powered Smart Academic Management Platform that automates attendance, trac
 </p>
 
 <p align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3500&pause=800&color=4F9DFF&center=true&vCenter=true&width=900&lines=AI+Powered+Curriculum+Management;Smart+Attendance+System;Student+Activity+Tracking;Modern+Education+Platform;Built+with+React+%2B+TypeScript" />
-
+  <img src="https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react" alt="React"/>
+  <img src="https://img.shields.io/badge/TypeScript-blue?style=for-the-badge&logo=typescript" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Vite-purple?style=for-the-badge&logo=vite" alt="Vite"/>
 </p>
-
 ---
 
 <p align="center">
