@@ -12,16 +12,6 @@ An AI-Powered Smart Academic Management Platform that automates attendance, trac
   <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css" alt="Tailwind CSS"/>
   <img src="https://img.shields.io/badge/Vite-purple?style=for-the-badge&logo=vite" alt="Vite"/>
 </p>
----
-
-<p align="center">
-
-![React](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=for-the-badge&logo=typescript)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css)
-![Vite](https://img.shields.io/badge/Vite-purple?style=for-the-badge&logo=vite)
-
-</p>
 
 ---
 
