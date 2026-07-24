@@ -68,14 +68,16 @@ Smart-Curriculum-App/
 │── public/
 │── package.json
 │── README.md
+
 ⚙️ Installation
 1️⃣ Clone Repository
-git clone https://github.com/your-username/smart-curriculum-attendance-app.git
+git clone https://github.com/Divyadharshini-03r/SmartCurriculum-and-attendance-activity
 cd smart-curriculum-attendance-app
 2️⃣ Install Dependencies
 npm install
 3️⃣ Run Project
 npm start
+
 🔐 Login Roles
 Admin
 Faculty
@@ -86,26 +88,14 @@ Reduces paperwork
 Accurate reports
 Better academic monitoring
 Easy communication between faculty & students
-📸 Screenshots
 
-Add screenshots here after uploading project
 
-![Dashboard](./screenshots/dashboard.png)
-![Attendance](./screenshots/attendance.png)
 🌟 Future Enhancements
 Face Recognition Attendance
 Mobile App Version
 AI-based Performance Prediction
 SMS / Email Notifications
-Cloud Backup
-🤝 Contributing
 
-Pull requests are welcome.
-For major changes, open an issue first.
-
-📜 License
-
-MIT License
 
 👨‍💻 Author
 
