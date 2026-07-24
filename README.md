@@ -16,10 +16,6 @@ An AI-Powered Smart Academic Management Platform that automates attendance, trac
 
 <p align="center">
 
-![Stars](https://img.shields.io/github/stars/yourusername/SmartCurriculum?style=for-the-badge)
-![Forks](https://img.shields.io/github/forks/yourusername/SmartCurriculum?style=for-the-badge)
-![Issues](https://img.shields.io/github/issues/yourusername/SmartCurriculum?style=for-the-badge)
-![License](https://img.shields.io/github/license/yourusername/SmartCurriculum?style=for-the-badge)
 ![React](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=for-the-badge&logo=typescript)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css)
