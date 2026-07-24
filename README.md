@@ -37,29 +37,7 @@ The **Smart Curriculum & Attendance Activity System** simplifies educational adm
 
 ---
 
-# 🎥 Preview
 
-<p align="center">
-
-<img width="850" src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif">
-
-</p>
-
----
-
-# 📸 Screenshots
-
-> Replace these images after uploading screenshots.
-
-| Dashboard | Attendance |
-|------------|------------|
-| ![](images/dashboard.png) | ![](images/attendance.png) |
-
-| Curriculum | Student Profile |
-|------------|----------------|
-| ![](images/curriculum.png) | ![](images/profile.png) |
-
----
 
 # 🚀 Features
 
